@@ -1,0 +1,10 @@
+.env
+.venv/
+.tools/
+.npm-cache/
+.codepilot/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+dist/

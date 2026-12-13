@@ -1,0 +1,336 @@
+{
+  "runs": [
+    {
+      "mode": "scripted",
+      "name": "Scripted workflow verification",
+      "scenarios": 12,
+      "recorded_at": "2026-12-10T17:09:37.086094+00:00",
+      "success_rate": 100.0,
+      "test_pass_rate": 100.0,
+      "average_attempts": 1.5,
+      "average_seconds": 3.66,
+      "failed_tasks": 0,
+      "total_tokens": null,
+      "cases": [
+        {
+          "scenario": "free-shipping",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 3.266,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "inclusive-days",
+          "resolved": true,
+          "attempts": 2,
+          "seconds": 4.375,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "area",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 2.937,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "quantity-validation",
+          "resolved": true,
+          "attempts": 2,
+          "seconds": 4.188,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "integer-fallback",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 2.937,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "unique-order",
+          "resolved": true,
+          "attempts": 2,
+          "seconds": 5.125,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "clamp",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 2.828,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "normalize-label",
+          "resolved": true,
+          "attempts": 2,
+          "seconds": 3.844,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "active-total",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 3.125,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "mean",
+          "resolved": true,
+          "attempts": 2,
+          "seconds": 4.047,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "latest-event",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 3.063,
+          "tokens": null,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "empty-prefix",
+          "resolved": true,
+          "attempts": 2,
+          "seconds": 4.171,
+          "tokens": null,
+          "test_status": "passed"
+        }
+      ]
+    },
+    {
+      "mode": "baseline",
+      "name": "Gemini single attempt",
+      "scenarios": 12,
+      "chat_model": "gemini-2.5-flash",
+      "recorded_at": "2026-12-10T17:32:56.603244+00:00",
+      "success_rate": 100.0,
+      "test_pass_rate": 100.0,
+      "average_attempts": 1,
+      "average_seconds": 6.44,
+      "failed_tasks": 0,
+      "total_tokens": 2777,
+      "cases": [
+        {
+          "scenario": "free-shipping",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 3.781,
+          "tokens": 194,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "inclusive-days",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 3.359,
+          "tokens": 222,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "area",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 3.0,
+          "tokens": 225,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "quantity-validation",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 7.829,
+          "tokens": 224,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "integer-fallback",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 3.0,
+          "tokens": 280,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "unique-order",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 4.937,
+          "tokens": 223,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "clamp",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 2.625,
+          "tokens": 242,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "normalize-label",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 28.953,
+          "tokens": 206,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "active-total",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 8.969,
+          "tokens": 242,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "mean",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 4.812,
+          "tokens": 243,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "latest-event",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 2.907,
+          "tokens": 234,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "empty-prefix",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 3.109,
+          "tokens": 242,
+          "test_status": "passed"
+        }
+      ]
+    },
+    {
+      "mode": "agent",
+      "name": "CodePilot with Gemini",
+      "scenarios": 12,
+      "chat_model": "gemini-2.5-flash",
+      "recorded_at": "2026-12-10T17:37:11.270807+00:00",
+      "success_rate": 100.0,
+      "test_pass_rate": 100.0,
+      "average_attempts": 1,
+      "average_seconds": 21.22,
+      "failed_tasks": 0,
+      "total_tokens": 29584,
+      "cases": [
+        {
+          "scenario": "free-shipping",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 11.609,
+          "tokens": 2368,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "inclusive-days",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 26.813,
+          "tokens": 2412,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "area",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 8.937,
+          "tokens": 2424,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "quantity-validation",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 25.157,
+          "tokens": 2378,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "integer-fallback",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 11.14,
+          "tokens": 2597,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "unique-order",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 18.0,
+          "tokens": 2420,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "clamp",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 19.0,
+          "tokens": 2649,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "normalize-label",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 18.328,
+          "tokens": 2313,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "active-total",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 23.625,
+          "tokens": 2573,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "mean",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 62.188,
+          "tokens": 2443,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "latest-event",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 13.844,
+          "tokens": 2416,
+          "test_status": "passed"
+        },
+        {
+          "scenario": "empty-prefix",
+          "resolved": true,
+          "attempts": 1,
+          "seconds": 16.031,
+          "tokens": 2591,
+          "test_status": "passed"
+        }
+      ]
+    }
+  ]
+}
