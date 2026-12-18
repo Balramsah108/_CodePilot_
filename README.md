@@ -2,6 +2,17 @@
 
 CodePilot investigates Python and JavaScript bugs in public GitHub repositories. A LangGraph agent retrieves source, calls scoped repository tools through MCP, proposes a patch with Gemini, and runs pytest or the Node.js test runner in Docker. The dashboard streams progress and keeps task history in SQLite.
 
+## Run privately in GitHub Codespaces
+
+[Start a CodePilot codespace](https://codespaces.new/Balramsah108/_CodePilot_/tree/cloud-codespaces) or [resume an existing one](https://github.com/codespaces).
+
+1. Use a personal GitHub account. To stay within the [included quota](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces), keep paid usage blocked with a zero-dollar spending limit or leave the account without a payment method. Select the **2-core** machine.
+2. Set `CODEPILOT_GEMINI_API_KEY` as a personal Codespaces secret restricted to this repository. Use a free-tier Gemini project with billing disabled. Never commit a key. Setup builds the dashboard and both Docker test runners automatically.
+3. Open **Ports → CodePilot (8000) → Open in Browser** once setup finishes. Keep the port **Private**. GitHub sign-in protects this single-user app. Use trusted public repositories only. This build supports patch downloads and disables automatic GitHub pushes.
+4. Stop the codespace from [your Codespaces list](https://github.com/codespaces) when finished. Resume the same workspace to keep history. Stopped workspaces still count against storage, and deleting the workspace erases its history. Download any patches you need first.
+
+If startup fails, check the creation log and `.codepilot/server.log`. To retry setup and start the service, run `bash .devcontainer/setup.sh && bash .devcontainer/start.sh` in the codespace. After changing a secret, stop and resume the codespace.
+
 ## Run locally
 
 Install Git, uv, Node.js 24, and Docker with its Linux engine running. `uv sync` can provision Python 3.12. Add a Gemini API key to a local `.env` by copying `.env.example`.

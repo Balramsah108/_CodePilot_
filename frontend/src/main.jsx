@@ -229,10 +229,12 @@ function App() {
                 <input id="repository" type="url" value={repository} onChange={(event) => setRepository(event.target.value)} placeholder="https://github.com/owner/repo" required maxLength={200} />
                 <label htmlFor="bug">Bug description</label>
                 <textarea id="bug" value={bug} onChange={(event) => setBug(event.target.value)} placeholder="Include the file or feature, what happens, and what you expected." required minLength={10} maxLength={2500} rows={5} />
-                <label className="push-option">
+                {import.meta.env.VITE_CODESPACES === 'true' ? (
+                  <p className="muted">Private workspace · Approve a verified fix to download its patch.</p>
+                ) : <label className="push-option">
                   <input type="checkbox" checked={autoPush} onChange={(event) => setAutoPush(event.target.checked)} />
                   Push the fix to a new GitHub branch if tests pass
-                </label>
+                </label>}
                 <div className="form-footer"><button className="primary" type="submit" disabled={pending}><Play size={15} />{pending ? 'Starting…' : 'Start agent'}<ArrowRight size={15} /></button></div>
               </form>
             </section>

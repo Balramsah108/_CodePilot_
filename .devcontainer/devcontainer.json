@@ -1,0 +1,18 @@
+{
+  "name": "CodePilot",
+  "image": "mcr.microsoft.com/devcontainers/universal:linux",
+  "containerEnv": { "CODEPILOT_CHAT_MODEL": "gemini-2.5-flash" },
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "CodePilot", "onAutoForward": "notify" }
+  },
+  "otherPortsAttributes": { "onAutoForward": "ignore" },
+  "secrets": {
+    "CODEPILOT_GEMINI_API_KEY": {
+      "description": "Personal Gemini key for agent tasks. Use a free-tier project with billing disabled.",
+      "documentationUrl": "https://ai.google.dev/gemini-api/docs/api-key"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "bash .devcontainer/start.sh"
+}
